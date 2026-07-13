@@ -50,6 +50,61 @@ The project also provides REST APIs using Django REST Framework for employee and
 - PUT Reject Leave
 
 ---
+# Project Screenshots
+
+## Login
+
+![Login](screenshots/login.png)
+
+---
+
+## Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## Employee List
+
+![Employee List](screenshots/employee_list.png)
+
+---
+
+## Add Employee
+
+![Add Employee](screenshots/add_employee.png)
+
+---
+
+## Leave List
+
+![Leave List](screenshots/leave_list.png)
+
+---
+
+## Apply Leave
+
+![Apply Leave](screenshots/apply_leave.png)
+
+---
+
+## My Leaves
+
+![My Leaves](screenshots/my_leaves.png)
+
+---
+
+## Employee API
+
+![Employee API](screenshots/employee_api.png)
+
+---
+
+## Leave API
+
+
+
+---
 
 ## Technologies Used
 
