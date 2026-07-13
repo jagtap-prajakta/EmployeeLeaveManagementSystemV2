@@ -94,7 +94,7 @@ The project also provides REST APIs using Django REST Framework for employee and
 
 ---
 
-## Employee API
+<!-- ## Employee API
 
 ![Employee API](screenshots/employee_api.png)
 
@@ -102,7 +102,13 @@ The project also provides REST APIs using Django REST Framework for employee and
 
 ## Leave API
 
+ -->
 
+---
+
+## ER Diagram
+
+![ER Diagram](screenshots/ER_Diagram.png)
 
 ---
 
