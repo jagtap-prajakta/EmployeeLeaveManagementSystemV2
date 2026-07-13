@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+my_venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Database
+db.sqlite3
+
+# Environment Variables
+.env
+
+# Python package metadata
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
